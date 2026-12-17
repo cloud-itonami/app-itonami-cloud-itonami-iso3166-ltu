@@ -1,22 +1,16 @@
-export {
-  evaluateComplianceCheck,
-  recordGovernanceDecision,
-  registerOperatorEntity,
-  submitMarketEntryProposal,
-  uploadEvidenceArtifact,
-} from './ontology/actions.js';
+export { confirmTaxonomyScheme, recordCrosswalkEdge, registerConceptNode } from './ontology/actions.js';
 export * as $Actions from './ontology/actions.js';
 export {} from './ontology/agents.js';
 export * as $Agents from './ontology/agents.js';
 export { DomainGovernedArtifact } from './ontology/interfaces.js';
 export * as $Interfaces from './ontology/interfaces.js';
 export {
-  ComplianceCheck,
-  EvidenceArtifact,
-  GovernanceDecision,
-  MarketEntryProposal,
-  OperatorEntity,
-  RegulatorySpecBasis,
+  RepositoryAnchor,
+  Iso3166LtuConceptNode,
+  Iso3166LtuCrosswalkEdge,
+  Iso3166LtuReceipt,
+  Iso3166LtuSchemeEntry,
+  BunruiTaikeiScheme,
 } from './ontology/objects.js';
 export * as $Objects from './ontology/objects.js';
 export {} from './ontology/queries.js';
